@@ -1,4 +1,5 @@
 id: https://identifiers.org/brain-bican/genome-annotation-schema
+# Triggering workflow
 name: genome-annotation-schema
 title: Genome Annotation Schema
 description: |-
