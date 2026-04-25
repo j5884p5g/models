@@ -813,3 +813,4 @@ classes:
         range: float
         minimum_value: '0.0'
         maximum_value: '1.0'
+# Triggering workflow
