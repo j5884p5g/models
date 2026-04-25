@@ -1,5 +1,6 @@
 id: https://identifiers.org/brain-bican/anatomical-structure-schema
 name: anatomical-structure-schema
+# trigger workflow
 title: Anatomical Structure Schema
 description: |-
   The Anatomical Structure schema is designed to represent types and relationships of anatomical brain structures. 
