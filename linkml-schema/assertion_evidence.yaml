@@ -273,3 +273,5 @@ classes:
     from_schema: https://identifiers.org/brain-bican/assertion-evidence-schema
     is_a: Agent
     class_uri: prov:SoftwareAgent
+
+# trigger
