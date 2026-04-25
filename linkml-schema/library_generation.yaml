@@ -3036,3 +3036,5 @@ classes:
       data_type:
         description: The type of data in the file.
         from_schema: https://identifiers.org/brain-bican/library-generation-schema
+
+# Triggering workflow
